@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    .flashcard {
+      width: 300px;
+      height: 200px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #f9f9f9;
+      border: 2px solid #ddd;
+      text-align: center;
+      font-size: 1.2em;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="flashcard" onclick="flipCard()">
+    <div id="cardText">What is a Sublayer in USD?</div>
+  </div>
+
+  <script>
+    let showingQuestion = true;
+    const question = "What is a Sublayer in USD?";
+    const answer = "A layer stacked vertically in a USD stage; it provides override precedence.";
+
+    function flipCard() {
+      const card = document.getElementById("cardText");
+      if (showingQuestion) {
+        card.textContent = answer;
+      } else {
+        card.textContent = question;
+      }
+      showingQuestion = !showingQuestion;
+    }
+  </script>
+</body>
+</html>
